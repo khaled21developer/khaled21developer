@@ -8,7 +8,7 @@ I build web applications end to end, turn messy data into clear answers, and run
 
 | Role | Evidence |
 |---|---|
-| [Full-stack developer](#full-stack-developer) | Nearly 4 years building web applications, with public code below |
+| [Full-stack developer](#full-stack-developer) | Nearly 4 years building web applications, with product pages and screenshots below |
 | [Data analyst](#data-analyst) | Analysis of 110,527 records in a public notebook, and an IBM capstone project |
 | [Project coordinator](#project-coordinator) | 4 clean water projects delivered for more than 300 families |
 
@@ -25,7 +25,7 @@ Python, Django, Django REST Framework, Flask, FastAPI, PostgreSQL, JavaScript, T
 - Built a digital products marketplace with Stripe Checkout, and an online bookstore with Stripe and PayPal
 - Developed websites and Django services for Ashal Education and Business in Oman, reviewed code and deployed to the live server
 
-The marketplace, the bookstore and my other projects are in private repositories. I can give access on request.
+ProjectHub, DomainPilot and Qalam are commercial products, so their pages show features and screenshots while the code stays private. The marketplace, the bookstore and my other projects are private too. For a hiring process, I can walk you through the code or give read access on request.
 
 ## Data analyst
 
